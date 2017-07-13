@@ -1,3 +1,4 @@
+### Usage
 Get information of a store
 
 ### Table Name
