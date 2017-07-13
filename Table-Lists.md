@@ -9,9 +9,9 @@ http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=desc%20ecstore.app
 
 ### Available tables
 
-1. [Search Products `ecstore.product.search_products`](https://github.com/ec-yahoo/ntu-hackathon/wiki/Search-Products)
+1. [Search products `ecstore.product.search_products`](https://github.com/ec-yahoo/ntu-hackathon/wiki/Search-Products)
 2. [Get detailed product info on item page `ecstore.app.get_itempage_product`](https://github.com/ec-yahoo/ntu-hackathon/wiki/Get-Item-page-info)
-3. `ecstore.store.get_store`
+3. [Get store info `ecstore.store.get_store`](https://github.com/ec-yahoo/ntu-hackathon/wiki/Get-Store)
 4. `ecstore.store.search_stores`
 5. `ecstore.feed.get_feed WHERE contentTypes="TRENDING_PRODUCTS"`
 6. `ecstore.category.get_top_ranks`
