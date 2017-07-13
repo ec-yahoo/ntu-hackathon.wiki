@@ -1,3 +1,5 @@
+Try it on the [public partner YQL console](http://partner.yql.yahoo.com:4080/v1/test/console.html)
+
 1. `ecstore.product.search_products`
 2. `ecstore.app.get_itempage_product`
 3. `ecstore.store.get_store`
