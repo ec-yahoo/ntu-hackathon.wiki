@@ -1,4 +1,5 @@
-Try it on the public partner YQL endpoint (http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=<YOUR_YQL>)
+Try it on the public partner YQL endpoint  
+(http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=<YOUR_YQL>)  
 You may use `desc <TABLE_NAME>` to query for parameters and sample.
 
 For example(Please note that the space in the query is URL encoded): 
