@@ -1,6 +1,10 @@
-Table name: `ecstore.product.search_products`
+### Usage
+Search product according to conditions and/or keywords
 
-Parameters:  
+### Table name
+`ecstore.product.search_products`
+
+### Parameters 
 
 | Key             | Type   | Required | Description                                                           | Example            |
 |-----------------|--------|----------|-----------------------------------------------------------------------|--------------------|
@@ -13,12 +17,13 @@ Parameters:
 | minPrice        | string | false    | The lower price bound                                                 | `500`              |
 | maxPrice        | string | false    | The upper price bound                                                 | `9999`             |
 
-Sample Query:  
+### Sample Query
 ```yql
 select * from ecstore.product.search_products where categoryId="152981801"
 ```
 
-Sample response:  
+### Sample response
+ 
 ```json
 {
  "query": {
