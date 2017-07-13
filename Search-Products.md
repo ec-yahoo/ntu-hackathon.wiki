@@ -1,3 +1,5 @@
+Table name: `ecstore.product.search_products`
+
 Parameters:  
 
 | Key             | Type   | Required | Description                                                           | Example            |
