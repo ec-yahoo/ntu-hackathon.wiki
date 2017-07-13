@@ -1,19 +1,21 @@
+### Usage
 To get the related info of the product
 
-Table name: `ecstore.app.get_itempage_product`
+### Table Name
+`ecstore.app.get_itempage_product`
 
-Parameter:
+### Parameter
 
 | Key         | Description | Required | Example          |
 |-------------|-------------|----------|------------------|
 | `productId` | Product ID  | true     | `p0414136736440` |
 
-Sample Query:
+### Sample Query
 ```yql
 select * from ecstore.app.get_itempage_product where productId="p0414136736440"
 ```
 
-Sample Response:   
+### Sample Response   
 ```json
 {
  "query": {
