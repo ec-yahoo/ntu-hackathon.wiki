@@ -1,8 +1,8 @@
 Try it on the [public partner YQL console](http://partner.yql.yahoo.com:4080/v1/test/console.html)
 You may use `desc <TABLE_NAME>` to query for parameters and sample.
-For example:
+
+For example(Please note that the space in the query is URL encoded): 
 http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=desc%20ecstore.app.get_product
-(Please note that the space in the query is URL encoded)
 
 ### Available tables
 
