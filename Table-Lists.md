@@ -12,6 +12,5 @@ Try it on the [public partner YQL console](http://partner.yql.yahoo.com:4080/v1/
 10. `ecstore.category.get_category`
 11. `ecstore.category.get_parent_categoriesdesc`
 12. `ecstore.category.get_sub_categories`
-13. `ecstore.data.products_view_also_view`
 14. `ecstore.app.get_related_items`
 15. `ecstore.info.get_zipcode`
