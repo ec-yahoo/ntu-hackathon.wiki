@@ -1,5 +1,7 @@
 To get the related info of the product
 
+Table name: `ecstore.app.get_itempage_product`
+
 Parameter:
 
 | Key         | Description | Required | Example          |
