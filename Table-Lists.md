@@ -4,7 +4,7 @@ For example:
 http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=desc%20ecstore.app.get_product
 (Please note that the space in the query is URL encoded)
 
-###Available tables
+### Available tables
 
 1. `ecstore.product.search_products`
 2. `ecstore.app.get_itempage_product`
