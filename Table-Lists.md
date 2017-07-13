@@ -7,7 +7,7 @@ http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=desc%20ecstore.app
 
 ### Available tables
 
-1. `ecstore.product.search_products`
+01. `ecstore.product.search_products`
 2. `ecstore.app.get_itempage_product`
 3. `ecstore.store.get_store`
 4. `ecstore.store.search_stores`
