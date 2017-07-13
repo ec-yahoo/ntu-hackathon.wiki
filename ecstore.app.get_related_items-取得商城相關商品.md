@@ -1,7 +1,8 @@
 API :  ecstore.app.get_related_items  
-URL :  select * from ecstore.app.get_related_items where productId="p084272335532"  
+Input :  productId ( ex p084272335532 )
+Example :  select * from ecstore.app.get_related_items where productId="p084272335532"  
 Desc :  用一個商品編號取得相關商品資訊  
-Sample : [https://partner.yql.yahoo.com/v1/public/yqlq=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json  ](https://partner.yql.yahoo.com/v1/public/yqlq=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json  ) 
+Sample : [https://partner.yql.yahoo.com/v1/public/yql=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json  ](https://partner.yql.yahoo.com/v1/public/yql=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json  ) 
 Res : 
 ```json 
 {  
