@@ -10,6 +10,7 @@ N/A
 `select * from ecstore.app.get_onboarding_store_intro`
 
 ### Sample Response
+url：http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.app.get_onboarding_store_intro&format=json&callback=cbfunc
 ```json
 {
  "query": {
