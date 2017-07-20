@@ -22,7 +22,7 @@ Get review and rating information by product ot store
 
 
 ### Sample Query
-`select * from ecstore.rnr.product_review where targetType="product" and productId="p0084133288711" and start="1" and count="5"`
+`select * from ecstore.rnr.product_review where targetType="product" and productId="p0084133288711" and start="1" and count="5"&format=json`
 
 ### Sample Response
 ```json
