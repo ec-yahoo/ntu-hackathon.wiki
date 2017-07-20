@@ -9,7 +9,7 @@ This API allows client to retrieve information about one or more categories.
 | categoryIds | list of category id  | true     | `152982958,152983007` |
 
 ### Sample Query
-`select * from ecstore.category.get_categories where categoryIds="152982958,152983007"`
+`select * from ecstore.category.get_categories where categoryIds="152982958,152983007"&format=json`
 
 ### Sample Response
 ```json
