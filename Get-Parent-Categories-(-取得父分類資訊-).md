@@ -17,12 +17,6 @@ Get Parent Categories
 
 uri : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.category.get_parent_categories%20where%20categoryId%3D%22152982958%22&format=json
 
-
-desc: get parent categories by categoryId
-
-
-required key: string of categoryId
-
 responde : 
 ```json
 {
