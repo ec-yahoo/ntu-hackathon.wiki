@@ -12,7 +12,7 @@ This API allows client to get zip codes in specific country.
 `select * from ecstore.info.get_zipcode where ccode="tw"`
 
 ### Sample Response
-url : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.info.get_zipcode%20where%20ccode%3D%22tw%22&format=json
+url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.info.get_zipcode%20where%20ccode%3D%22tw%22&format=json
 
 ```json 
 {  
