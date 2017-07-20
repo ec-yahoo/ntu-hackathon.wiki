@@ -1,3 +1,4 @@
+# Usage
 Try it on the public partner YQL endpoint  
 (http://partner.yql.yahoo.com:4080/v1/public/yql?format=json&q=`<YOUR_YQL>`)  
 
