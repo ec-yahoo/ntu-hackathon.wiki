@@ -10,7 +10,7 @@ select * from ecstore.category.get_top_ranks"
 ```
 
 ### Sample response
-https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_top_ranks&format=json
+url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_top_ranks&format=json
 
 ```json
 {
