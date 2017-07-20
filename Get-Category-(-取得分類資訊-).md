@@ -9,7 +9,7 @@ This API allows client to get category information by categoryId.
 | categoryId | category id  | true     | `22152983414` |
 
 ### Sample Query
-`select * from ecstore.category.get_category where categoryId ="22152983414"&format=json`
+`select * from ecstore.category.get_category where categoryId ="22152983414"`
 
 ### Sample Response
 ```json
