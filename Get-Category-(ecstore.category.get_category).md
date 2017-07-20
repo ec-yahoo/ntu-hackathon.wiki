@@ -1,16 +1,17 @@
+This API allows client to get category information by categoryId.
 
-API endpoint : ecstore.category.get_category
+### Table Name
+`ecstore.category.get_category`
 
+### Parameters
+| Keys        | Description          | Required | Example               |
+|-------------|----------------------|----------|-----------------------|
+| categoryId | category id  | true     | `22152983414` |
 
-uri : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.category.get_category%20where%20categoryId%3D%22152983414%22&format=json
+### Sample Query
+`select * from ecstore.category.get_category where categoryId ="22152983414"&format=json`
 
-
-desc: get category by categoryId
-
-
-required key: string of categoryId
-
-responde : 
+### Sample Response
 ```json
 {
  "query": {
