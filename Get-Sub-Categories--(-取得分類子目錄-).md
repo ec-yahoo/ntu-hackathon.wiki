@@ -18,7 +18,6 @@ Get Sub Categories
 
 uri : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.category.get_sub_categories%20where%20categoryId%3D%22152983414%22&format=json
 
-responde : 
 ```json
 {
  "query": {
