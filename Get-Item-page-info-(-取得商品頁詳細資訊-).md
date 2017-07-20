@@ -15,7 +15,8 @@ To get the related info of the product
 select * from ecstore.app.get_itempage_product where productId="p0414136736440"
 ```
 
-### Sample Response   
+### Sample Response 
+url : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.app.get_itempage_product%20where%20productId%3D%22p0414136736440%22&format=json&callback=cbfunc  
 ```json
 {
  "query": {
