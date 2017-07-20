@@ -21,7 +21,7 @@ select * from ecstore.feed.get_feed WHERE feedType="RECOMMENDED"
 ```
 
 ### Sample response
-https://partner.yql.yahoo.com/v1/public/yql?q=%20SELECT%20*%20FROM%20ecstore.feed.get_feed%20WHERE%20feedType%3D%22RECOMMENDED%22&format=json
+url : https://partner.yql.yahoo.com/v1/public/yql?q=%20SELECT%20*%20FROM%20ecstore.feed.get_feed%20WHERE%20feedType%3D%22RECOMMENDED%22&format=json
 ```json
 {
 	"query": {
