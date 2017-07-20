@@ -23,7 +23,7 @@ select * from ecstore.product.search_products where categoryId="152981801"
 ```
 
 ### Sample response
-url : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.category.get_category%20where%20categoryId%20%3D%222144871583%22&format=json
+url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_category%20where%20categoryId%20%3D%222144871583%22&format=json
 
 ```json
 {
