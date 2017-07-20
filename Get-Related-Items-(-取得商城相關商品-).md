@@ -12,7 +12,7 @@ This API allows client to get a related products list from specific product.
 `select * from ecstore.app.get_related_items where productId="p084272335532"`
 
 ### Sample Response
-url :  https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22
+url :  https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json
 
 ```json 
 {  
