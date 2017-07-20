@@ -13,6 +13,7 @@ Get information of a store
 `select * from ecstore.store.get_store where storeId="hanshin"`
 
 ### Sample Response
+url : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.store.get_store%20where%20storeId%3D%22hanshin%22&format=json
 ```json
 {
  "query": {
