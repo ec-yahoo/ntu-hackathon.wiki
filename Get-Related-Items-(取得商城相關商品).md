@@ -1,9 +1,17 @@
-API :  ecstore.app.get_related_items  
-Input :  productId ( ex p084272335532 )
-Example :  select * from ecstore.app.get_related_items where productId="p084272335532"  
-Desc :  用一個商品編號取得相關商品資訊  
-Sample : [https://partner.yql.yahoo.com/v1/public/yql=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json  ](https://partner.yql.yahoo.com/v1/public/yql=select%20*%20from%20ecstore.app.get_related_items%20where%20productId%3D%22p084272335532%22&format=json  ) 
-Res : 
+This API allows client to get a releated products information from specific product.
+
+### Table Name
+`ecstore.app.get_related_items`
+
+### Parameters
+| Keys        | Description          | Required | Example               |
+|-------------|----------------------|----------|-----------------------|
+| productId | product id  | true     | `p084272335532 ` |
+
+### Sample Query
+`select * from ecstore.app.get_related_items where productId="p084272335532"`
+
+### Sample Response
 ```json 
 {  
    "query":{  
