@@ -19,7 +19,7 @@ Search product according to conditions and/or keywords
 
 ### Sample Query
 ```yql
-select * from ecstore.product.search_products where categoryId="152981801"
+select * from ecstore.product.search_products where categoryId="152981801"&format=json
 ```
 
 ### Sample response
