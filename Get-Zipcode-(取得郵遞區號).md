@@ -1,9 +1,17 @@
-API ecstore.info.get_zipcode  
-Input ccode 
-Url "select * from ecstore.info.get_zipcode where ccode=\"tw\""
-Sample 
-https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.info.get_zipcode%20where%20ccode%3D'tw'&format=json  
-Res:  
+This API allows client to get zip codes in specific country.
+
+### Table Name
+`ecstore.info.get_zipcode`
+
+### Parameters
+| Keys        | Description          | Required | Example               |
+|-------------|----------------------|----------|-----------------------|
+| code | country code  | true     | `tw` |
+
+### Sample Query
+`select * from ecstore.info.get_zipcode where ccode=\"tw\"`
+
+### Sample Response
 ```json 
 {  
    "query":{  
@@ -1842,4 +1850,5 @@ Res:
          }
       }
    }
-}```
+}
+```
