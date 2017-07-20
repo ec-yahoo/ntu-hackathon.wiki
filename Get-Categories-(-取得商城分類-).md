@@ -13,7 +13,7 @@ This API allows client to retrieve information about one or more categories.
 
 
 ### Sample Response
-url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_categories%20where%20categoryIds%3D%22152982958%2C152983007%22&format=json&callback=cbfunc
+url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_categories%20where%20categoryIds%3D%22152982958%2C152983007%22&format=json
 ```json
 {
  "query": {
