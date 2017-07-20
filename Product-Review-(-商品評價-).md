@@ -25,6 +25,8 @@ Get review and rating information by product ot store
 `select * from ecstore.rnr.product_review where targetType="product" and productId="p0084133288711" and start="1" and count="5"`
 
 ### Sample Response
+url : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.rnr.product_review%20where%20targetType%3D%22product%22%20and%20productId%3D%22p0084133288711%22%20and%20start%3D%221%22%20and%20count%3D%225%22&format=json
+
 ```json
 {
  "query": {
