@@ -1,4 +1,4 @@
-This API allows client to get a releated products information from specific product.
+This API allows client to get a related products list from specific product.
 
 ### Table Name
 `ecstore.app.get_related_items`
