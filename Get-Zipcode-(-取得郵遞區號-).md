@@ -9,7 +9,7 @@ This API allows client to get zip codes in specific country.
 | code | country code  | true     | `tw` |
 
 ### Sample Query
-`select * from ecstore.info.get_zipcode where ccode=\"tw\"`
+`select * from ecstore.info.get_zipcode where ccode="tw"&format=json`
 
 ### Sample Response
 ```json 
