@@ -15,7 +15,7 @@ Get Parent Categories
 
 ### Sample Response
 
-url : http://partner.yql.yahoo.com:4080/v1/public/yql?q=select%20*%20from%20ecstore.category.get_parent_categories%20where%20categoryId%3D%22152982958%22&format=json
+url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_parent_categories%20where%20categoryId%3D%22152982958%22&format=json
 
 ```json
 {
