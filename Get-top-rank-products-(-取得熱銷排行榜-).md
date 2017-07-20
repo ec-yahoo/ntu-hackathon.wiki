@@ -6,7 +6,7 @@ Get top rank product for each category
 
 ### Sample Query
 ```yql
-select * from ecstore.category.get_top_ranks" where format=json
+select * from ecstore.category.get_top_ranks"
 ```
 
 ### Sample response
