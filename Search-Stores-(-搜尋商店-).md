@@ -14,7 +14,7 @@ Search store by keyword
 
 ### Sample Query
 ```yql
-select * from ecstore.store.search_stores WHERE keyword="東京"
+select * from ecstore.store.search_stores WHERE keyword="東京"&format=json
 ```
 ### Sample response
 https://partner.yql.yahoo.com/v1/public/yql?q=%20SELECT%20*%20FROM%20ecstore.store.search_stores%20WHERE%20keyword%3D%22%E6%9D%B1%E4%BA%AC%22&format=json
