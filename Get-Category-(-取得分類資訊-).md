@@ -12,7 +12,7 @@ This API allows client to get category information by categoryId.
 `select * from ecstore.category.get_category where categoryId ="2144871583"`
 
 ### Sample Response
-url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_category%20where%20categoryId%20%3D%222144871583%22&format=json&callback=cbfunc 
+url : https://partner.yql.yahoo.com/v1/public/yql?q=select%20*%20from%20ecstore.category.get_category%20where%20categoryId%20%3D%222144871583%22&format=json 
 ```json
 {
  "query": {
