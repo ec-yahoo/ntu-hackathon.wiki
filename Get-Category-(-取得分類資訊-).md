@@ -6,35 +6,38 @@ This API allows client to get category information by categoryId.
 ### Parameters
 | Keys        | Description          | Required | Example               |
 |-------------|----------------------|----------|-----------------------|
-| categoryId | category id  | true     | `22152983414` |
+| categoryId | category id  | true     | `2144871583` |
 
 ### Sample Query
-`select * from ecstore.category.get_category where categoryId ="22152983414"`
+`select * from ecstore.category.get_category where categoryId ="2144871583"`
 
 ### Sample Response
 ```json
 {
  "query": {
   "count": 1,
-  "created": "2017-07-13T08:32:24Z",
-  "lang": "en-US",
+  "created": "2017-07-20T03:59:49Z",
+  "lang": "zh-TW",
   "results": {
    "Response": {
     "Status": "ok",
     "Result": {
      "category": {
-      "categoryId": "152983414",
-      "name": "單眼相機/鏡頭",
+      "categoryId": "2144871583",
+      "name": "漢神百貨品牌服飾",
       "level": 2,
       "isLink": 0,
       "isLeaf": 0,
       "isAdult": 0,
-      "displayMode": "both",
-      "parentCategoryId": "152983413"
+      "displayMode": "pic",
+      "parentCategoryId": "152981801"
      }
     }
    }
   }
  }
 }
+ 
+ 
+
 ```
