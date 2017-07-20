@@ -12,7 +12,7 @@ To get the related info of the product
 
 ### Sample Query
 ```yql
-select * from ecstore.app.get_itempage_product where productId="p0414136736440"
+select * from ecstore.app.get_itempage_product where productId="p0414136736440"&format=json
 ```
 
 ### Sample Response   
